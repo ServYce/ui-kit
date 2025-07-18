@@ -11,6 +11,7 @@ import CardImage from '$lib/cards/base/CardImage.svelte';
 import CardInput from '$lib/cards/base/CardInput.svelte';
 import CardModal from '$lib/cards/base/CardModal.svelte';
 import CardNumberInput from '$lib/cards/base/CardNumberInput.svelte';
+import CardPinInput from '$lib/cards/base/CardPinInput.svelte';
 import CardScrollArea from '$lib/cards/base/CardScrollArea.svelte';
 import CardSlider from '$lib/cards/base/CardSlider.svelte';
 import CardSonner from '$lib/cards/base/CardSonner.svelte';
@@ -90,6 +91,11 @@ export const baseComponents: ComponentCard[] = [
 		component: CardNumberInput,
 		label: 'Number Input',
 		href: 'number-input'
+	},
+	{
+		component: CardPinInput,
+		label: 'Pin Input',
+		href: 'pin-input'
 	},
 	{
 		component: CardScrollArea,

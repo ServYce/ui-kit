@@ -18,6 +18,7 @@ export * from './modal';
 export * from './navbar';
 export * from './number-input';
 export * from './paragraph';
+export * from './pin-input';
 export * from './popover';
 export * from './prose';
 export * from './scroll-area';
